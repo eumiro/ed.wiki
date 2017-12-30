@@ -1,6 +1,6 @@
 ------------------------------------------------------------------------
 
-The GNU ed line editor {#the-gnu-ed-line-editor .unnumbered}
+The GNU ed line editor
 ----------------------
 
 This manual is for GNU ed (version 1.14.2, 4 June 2017).
@@ -42,7 +42,7 @@ any later version published by the Free Software Foundation; with no
 Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
 
 
-1 Overview {#overview .chapter}
+1 Overview
 ----------
 
 [ed] is a line-oriented text editor. It is used to create,
@@ -93,7 +93,7 @@ command. If fewer addresses are given than the command accepts, then
 default addresses are supplied.
 
 
-2 Introduction to line editing {#introduction-to-line-editing .chapter}
+2 Introduction to line editing
 ------------------------------
 
 [ed]{.command} was created, along with the Unix operating system, by Ken
@@ -319,7 +319,7 @@ documents are:
 > Addison-Wesley, 1981.
 
 
-3 Invoking ed {#invoking-ed .chapter}
+3 Invoking ed
 -------------
 
 The format for running [ed]{.command} is:
@@ -388,16 +388,7 @@ prefixed with a bang.
 
 Exit status: 0 if no errors occurred; otherwise \>0.
 
-::: {.node}
-[]{#Line-addressing}
-
-------------------------------------------------------------------------
-
-Next: [Regular expressions](#Regular-expressions), Previous: [Invoking
-ed](#Invoking-ed), Up: [Top](#Top)
-:::
-
-4 Line addressing {#line-addressing .chapter}
+4 Line addressing
 -----------------
 
 An address represents the number of a line in the buffer. [ed]{.command}
@@ -493,7 +484,7 @@ the last line in the buffer. It is an error if a search for a re fails
 to find a matching line.
 
 
-5 Regular expressions {#regular-expressions .chapter}
+5 Regular expressions
 ---------------------
 
 Regular expressions are patterns used in selecting text. For example,
@@ -657,7 +648,7 @@ syntax.
 :   Matches any character not in a word.
 
 
-6 Commands {#commands .chapter}
+6 Commands
 ----------
 
 All [ed]{.command} commands are single characters, though some require
@@ -994,7 +985,7 @@ specified (in parenthesis).
     address is set to the address of the printed line.
 
 
-7 Limitations {#limitations .chapter}
+7 Limitations
 -------------
 
 If the terminal hangs up, [ed]{.command} attempts to write the buffer to
@@ -1026,7 +1017,7 @@ Attempting to quit [ed]{.command} or edit another file before writing a
 modified buffer results in an error. If the command is entered a second
 time, it succeeds, but any changes to the buffer are lost.
 
-9 Reporting bugs {#reporting-bugs .chapter}
+9 Reporting bugs
 ----------------
 
 There are probably bugs in [ed]{.command}. There are certainly errors
@@ -1038,7 +1029,7 @@ If you find a bug in [ed]{.command}, please send electronic mail to
 <bug-ed@gnu.org>. Include the version number, which you can find by
 running `ed --version`.
 
-10 GNU Free Documentation License {#gnu-free-documentation-license .chapter}
+10 GNU Free Documentation License
 ---------------------------------
 
 ::: {align="center"}
